@@ -2,7 +2,7 @@
 Modrinth does not have FTB mods so they need to be installed externally from CurseForge due to copyright reasons.
 
 # Step 1: Installing the Modpack
-install the modpack and make sure its available in your Modrinth app library.
+Install the modpack and make sure its available in your Modrinth app library.
 
 # Step 2: Downloading the FTB Mods
 On the modpack homepage (or below) you will find 5 links to different FTB mods required to make the questing system work.
