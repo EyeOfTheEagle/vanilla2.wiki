@@ -1,5 +1,5 @@
-# Modrinth Installation Guide
-Modrinth does not have FTB mods so they need to be installed externally from CurseForge.
+# Why?
+Modrinth does not have FTB mods so they need to be installed externally from CurseForge due to copyright reasons.
 
 # Step 1: Installing the Modpack
 install the modpack and make sure its available in your Modrinth app library.
