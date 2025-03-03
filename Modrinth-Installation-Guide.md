@@ -5,7 +5,7 @@ Modrinth does not have FTB mods so they need to be installed externally from Cur
 Install the modpack and make sure its available in your Modrinth app library.
 
 # Step 2: Downloading the FTB Mods
-You can find the required FTB mods below or on the modpack homepage. Click all of these links and make sure the mods are downloaded
+You can find the required FTB mods below or on the modpack homepage. Click all of these links and make sure the mods are downloaded.
 
 - [FTB Quests](https://www.curseforge.com/minecraft/mc-mods/ftb-quests-fabric/download/6167038) 
 - [FTB Teams](https://www.curseforge.com/minecraft/mc-mods/ftb-teams-fabric/download/6119436) 
@@ -19,3 +19,6 @@ You can find the required FTB mods below or on the modpack homepage. Click all o
 - Click on "add from file"
 - Navigate to your downloads folder
 - Open all the FTB mods, making sure you add all 5 of them
+
+# Step 4: Play!
+You are now all ready to start playing. Have fun and enjoy the modpack!
