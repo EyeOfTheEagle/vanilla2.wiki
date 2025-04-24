@@ -1,7 +1,7 @@
 # Why?
 Modrinth does not have FTB mods so they need to be installed externally from CurseForge due to copyright reasons.
 
-If you don't want to install them mannually you can download the pack from [CurseForge](https://www.curseforge.com/minecraft/modpacks/vanilla-ii-journey)
+Alternatively you can download the pack from [CurseForge](https://www.curseforge.com/minecraft/modpacks/vanilla-ii-journey)
 
 # Step 1: Installing the Modpack
 Install the modpack and make sure its available in your Modrinth app library.
