@@ -7,7 +7,7 @@ Alternatively you can download the pack from [CurseForge](https://www.curseforge
 Install the modpack and make sure its available in your Modrinth app library.
 
 # Step 2: Downloading the FTB Mods
-You can find the required FTB mods below or on the modpack homepage. Click all of these links and make sure the mods are downloaded.
+You can find the required FTB mods below or on the modpack homepage. The download will start as soon as the link has been clicked. Make sure all __5__ files are available in your downloads folder.
 
 - [FTB Quests](https://www.curseforge.com/minecraft/mc-mods/ftb-quests-fabric/download/6167038) 
 - [FTB Teams](https://www.curseforge.com/minecraft/mc-mods/ftb-teams-fabric/download/6119436) 
